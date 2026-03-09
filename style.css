@@ -1,0 +1,116 @@
+* Base styles */ * {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family:
+    system-ui,
+    -apple-system,
+    Segoe UI,
+    Roboto,
+    TT Lakes Neue Trial sans-serif;
+  color: #333;
+  line-height: 1.6;
+  width: 320px;
+  font-size: 16px;
+}
+.container {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  height: 1000px;
+  padding: 20px;
+}
+
+.header {
+  background-color: none;
+  border: none;
+  flex-direction: column;
+  display: flex;
+  padding-bottom: 15%;
+}
+
+.header__burger-icon .header__group-icon .header__search-icon {
+  display: inline;
+  flex-direction: column;
+}
+
+.header__search-icon {
+  flex-direction: column;
+  block-size: 40px;
+  padding-left: 20%;
+  object-position:
+    67%,
+    -100%;
+}
+
+button {
+  background: none;
+  border: none;
+  z-index: 0;
+  border-radius: 25px;
+  cursor: pointer;
+}
+.footer {
+  display: flex;
+}
+a:hover {
+  text-decoration: underline blue;
+}
+
+a:link,
+a:visited,
+a:hover,
+a:active {
+  color: #000000;
+}
+
+.main-menu__ul {
+  list-style: none;
+  padding-bottom: 75%;
+}
+
+.main__menu-item3,
+.main__menu-item4,
+.main__menu-item5,
+.main__menu-item6,
+.main__menu-item7,
+.main__menu-item8 {
+  padding: 16px 0;
+}
+.main__menu-item2 {
+  padding: 16px 0;
+  text-decoration: solid;
+  font-weight: 500;
+  text-shadow: 0 4px 4px black;
+}
+
+.main__menu-item1 {
+  border-left: 4px solid;
+  border-color: #41f6d7;
+  padding: 5px 0;
+}
+
+a {
+  text-decoration: none;
+}
+.footer__language {
+  display: flex;
+  padding: none;
+}
+.footer__lang-ru,
+.footer__lang-en,
+.footer__lang-ch {
+  display: inline-block;
+  flex-direction: row;
+}
+
+.footer__lang-en,
+.footer__lang-ch {
+  padding-left: 20px;
+}
+
+.footer__phone {
+  text-decoration: bold #1b1c21;
+  font-weight: 700;
+  font-family: TT Lakes Neue Trial;
+}
