@@ -17,8 +17,10 @@ body {
 }
 .container {
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
-  height: 1000px;
-  padding: 20px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
 .header {
@@ -46,9 +48,12 @@ body {
 button {
   background: none;
   border: none;
-  z-index: 0;
   border-radius: 25px;
   cursor: pointer;
+}
+
+button:hover {
+  transform: rotate(360deg);
 }
 .footer {
   display: flex;
@@ -66,25 +71,19 @@ a:active {
 
 .main-menu__ul {
   list-style: none;
-  padding-bottom: 75%;
 }
 
-.main__menu-item3,
-.main__menu-item4,
-.main__menu-item5,
-.main__menu-item6,
-.main__menu-item7,
-.main__menu-item8 {
+.main__menu {
   padding: 16px 0;
 }
-.main__menu-item2 {
+.main__menu:hover {
   padding: 16px 0;
   text-decoration: solid;
   font-weight: 500;
   text-shadow: 0 4px 4px black;
 }
 
-.main__menu-item1 {
+.main__menu.active {
   border-left: 4px solid;
   border-color: #41f6d7;
   padding: 5px 0;
